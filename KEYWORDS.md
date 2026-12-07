@@ -3,7 +3,7 @@
 **Site:** https://stickers.domeseal.eu.cc/  
 **Repo:** zhenyu-2026/crystal-sticker-landing  
 **Audience:** English B2B overseas buyers (shops, creators, wholesale / distributors)  
-**Last reviewed:** 2026-12-03 (Asia/Shanghai)
+**Last reviewed:** 2026-12-07 (Asia/Shanghai)
 
 本文件是贴纸站 Google 自然搜索关键词管理表。本站只做贴纸业务，不卖打印机。
 
@@ -59,7 +59,7 @@ Footer may keep one light cross-link to the printer site; do not pitch equipment
 | `#paths` | B2C custom orders vs B2B wholesale | Two buy paths |
 | `#faq` | prices, samples, finishes | FAQ + FAQPage JSON-LD |
 | `#inquiry` / `#contact` | B2B samples / wholesale quote | Form + WhatsApp |
-| `#about` | Entity facts for GEO/AEO | Short citeable About / facts block |
+| `#about` / `#custom-china` | custom crystal UV stickers China; entity facts for GEO/AEO | About「Who」+ FAQ answer |
 
 Internal nav should keep: `#stickers`, `#specs`, `#faq`, `#inquiry` (and `#about` when present).
 
@@ -86,8 +86,8 @@ Goal: make it easy for AI answer engines to quote accurate product + factory fac
 
 ### Citeable facts (keep consistent on-page + JSON-LD)
 
-- **Who:** Crystal UV Stickers — China factory for 3D crystal dome stickers, plus custom crystal UV dome and tear-film stickers (metallic foil is a finish, not a separate brand).  
-- **What:** 3D crystal dome stickers from a China factory, plus waterproof crystal dome labels wholesale, and tear-film / metallic foil labels for retail and wholesale, including drinkware crystal UV stickers wholesale.  
+- **Who:** Crystal UV Stickers — China factory for custom crystal UV stickers, including 3D crystal dome stickers, plus custom crystal UV dome and tear-film stickers (metallic foil is a finish, not a separate brand).  
+- **What:** Custom crystal UV stickers from China, including 3D crystal dome stickers, waterproof crystal dome labels wholesale, and tear-film / metallic foil labels for retail and wholesale, including drinkware crystal UV stickers wholesale.  
 - **Where:** Made in China; English support (UTC+8).  
 - **How to buy:** No public unit prices or fixed MOQ; custom logo crystal stickers MOQ is confirmed on inquiry via WhatsApp or the form.  
 - **Not sold here:** UV / UV-DTF sticker printers (see printer site).  
@@ -125,3 +125,4 @@ Goal: make it easy for AI answer engines to quote accurate product + factory fac
 - 2026-11-27: targeted waterproof crystal dome labels wholesale — FAQ answer → `#waterproof` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-11-27`).
 - 2026-12-01: targeted custom logo crystal stickers MOQ — FAQ answer → `#moq` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-01`).
 - 2026-12-03: targeted 3D crystal dome stickers factory — FAQ answer → `#3d-crystal` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-03`).
+- 2026-12-07: targeted custom crystal UV stickers China — FAQ answer → `#custom-china` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-07`).
