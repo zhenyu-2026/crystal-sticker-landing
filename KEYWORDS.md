@@ -3,7 +3,7 @@
 **Site:** https://stickers.domeseal.eu.cc/  
 **Repo:** zhenyu-2026/crystal-sticker-landing  
 **Audience:** English B2B overseas buyers (shops, creators, wholesale / distributors)  
-**Last reviewed:** 2026-12-09 (Asia/Shanghai)
+**Last reviewed:** 2026-12-11 (Asia/Shanghai)
 
 本文件是贴纸站 Google 自然搜索关键词管理表。本站只做贴纸业务，不卖打印机。
 
@@ -61,6 +61,7 @@ Footer may keep one light cross-link to the printer site; do not pitch equipment
 | `#inquiry` / `#contact` | B2B samples / wholesale quote | Form + WhatsApp |
 | `#about` / `#custom-china` | custom crystal UV stickers China; entity facts for GEO/AEO | About「Who」+ FAQ answer |
 | `#holographic` | holographic crystal stickers China | Specs row + FAQ answer |
+| `#uv-resin` | UV resin crystal stickers samples | Specs material row + samples row + FAQ answer |
 
 Internal nav should keep: `#stickers`, `#specs`, `#faq`, `#inquiry` (and `#about` when present).
 
@@ -128,3 +129,4 @@ Goal: make it easy for AI answer engines to quote accurate product + factory fac
 - 2026-12-03: targeted 3D crystal dome stickers factory — FAQ answer → `#3d-crystal` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-03`).
 - 2026-12-07: targeted custom crystal UV stickers China — FAQ answer → `#custom-china` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-07`).
 - 2026-12-09: targeted holographic crystal stickers China — new specs row `#holographic` + FAQ answer → `#holographic` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-09`).
+- 2026-12-11: targeted UV resin crystal stickers samples — specs material row `#uv-resin` + samples row link + FAQ answer → `#uv-resin` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-11`).
