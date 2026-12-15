@@ -53,7 +53,7 @@ Footer may keep one light cross-link to the printer site; do not pitch equipment
 | `#why` / `#waterproof` | waterproof crystal dome labels wholesale; waterproof crystal finish; custom sizes; quote before pay | H2 + waterproof card + remaining cards + FAQ answer |
 | `#stickers` | crystal UV stickers retail & wholesale; tear-film / dome | H2, gallery alts, use-case list |
 | `#drinkware` | drinkware crystal UV stickers wholesale | Typical-uses item + FAQ answer |
-| `#specs` / `#moq` | material, tear-film, samples, custom logo crystal stickers MOQ | Spec table + MOQ row + FAQ answer |
+| `#specs` / `#moq` / `#b2b-samples` | material, tear-film, samples, waterproof crystal labels B2B samples, custom logo crystal stickers MOQ | Spec table + MOQ row + FAQ answer |
 | `#3d-crystal` | 3D crystal dome stickers factory | Specs row + FAQ answer |
 | `#metallic-foil` | metallic foil crystal UV stickers | Specs row + FAQ answer |
 | `#paths` | B2C custom orders vs B2B wholesale | Two buy paths |
@@ -130,3 +130,4 @@ Goal: make it easy for AI answer engines to quote accurate product + factory fac
 - 2026-12-07: targeted custom crystal UV stickers China — FAQ answer → `#custom-china` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-07`).
 - 2026-12-09: targeted holographic crystal stickers China — new specs row `#holographic` + FAQ answer → `#holographic` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-09`).
 - 2026-12-11: targeted UV resin crystal stickers samples — specs material row `#uv-resin` + samples row link + FAQ answer → `#uv-resin` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-11`).
+- 2026-12-15: targeted waterproof crystal labels B2B samples — specs Samples row `#b2b-samples` + samples FAQ answer → `#b2b-samples` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-15`).
