@@ -56,6 +56,7 @@ Footer may keep one light cross-link to the printer site; do not pitch equipment
 | `#specs` / `#moq` / `#b2b-samples` | material, tear-film, samples, waterproof crystal labels B2B samples, custom logo crystal stickers MOQ | Spec table + MOQ row + FAQ answer |
 | `#3d-crystal` | 3D crystal dome stickers factory | Specs row + FAQ answer |
 | `#metallic-foil` | metallic foil crystal UV stickers | Specs row + FAQ answer |
+| `#stickers` / `#custom-dome` | custom crystal dome stickers | Stickers H2 anchor + definition sentence + FAQ answer |
 | `#paths` | B2C custom orders vs B2B wholesale | Two buy paths |
 | `#faq` | prices, samples, finishes | FAQ + FAQPage JSON-LD |
 | `#inquiry` / `#contact` | B2B samples / wholesale quote | Form + WhatsApp |
@@ -132,3 +133,4 @@ Goal: make it easy for AI answer engines to quote accurate product + factory fac
 - 2026-12-11: targeted UV resin crystal stickers samples — specs material row `#uv-resin` + samples row link + FAQ answer → `#uv-resin` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-11`).
 - 2026-12-15: targeted waterproof crystal labels B2B samples — specs Samples row `#b2b-samples` + samples FAQ answer → `#b2b-samples` + tracked printer cross-links (`?src=stickers-about|stickers-footer&via=seo-2026-12-15`).
 - 2026-12-17: targeted UV DTF crystal stickers China factory — gallery roll-production caption #uv-dtf-factory + hero/stickers lead/About Who/FAQ answer link to #uv-dtf-factory + FAQPage JSON-LD wording + tracked printer cross-links (via=seo-2026-12-17).
+- 2026-12-21: targeted custom crystal dome stickers — stickers H2 #custom-dome + short definition sentence; FAQ answer and About Who link to #custom-dome; FAQPage JSON-LD wording synced; tracked printer cross-links (via=seo-2026-12-21).
